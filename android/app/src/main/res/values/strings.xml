@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">SpamGuard</string>
+
+    <!-- Écran d'analyse (Partie 2) -->
+    <string name="accueil_titre">Ce SMS est-il une arnaque ?</string>
+    <string name="accueil_sous_titre">Collez le message : notre modèle l’analyse en une seconde.</string>
+    <string name="hint_message">Message à analyser</string>
+    <string name="coller">Coller</string>
+    <string name="exemple_arnaque">Arnaque</string>
+    <string name="exemple_normal">Message normal</string>
+    <string name="analyser">Analyser le message</string>
+    <string name="erreur_vide">Saisissez ou collez un message</string>
+    <string name="presse_papiers_vide">Le presse-papiers est vide</string>
+    <string name="verdict_spam">Arnaque probable</string>
+    <string name="verdict_fiable">Message fiable</string>
+    <string name="confiance_format">Confiance du modèle : %d %%</string>
+    <string name="conseil_spam">Ne rappelez pas ce numéro, ne cliquez sur aucun lien et ne communiquez jamais votre code PIN ou Mobile Money.</string>
+    <string name="conseil_fiable">Rien de suspect détecté. Restez tout de même prudent si l’on vous demande de l’argent ou un code.</string>
+    <string name="texte_exemple_arnaque">WINNER!! As a valued network customer you have been selected to receive a 900 prize reward! To claim call 09061701461. Claim code KL341.</string>
+    <string name="texte_exemple_normal">Hey, are we still meeting at the library at 5pm? Let me know if you\'re running late.</string>
+
+    <!-- Écran Historique (Partie 3 - Étudiant A) -->
+    <string name="titre_historique">Historique</string>
+    <string name="vider">Tout effacer</string>
+    <string name="menu_historique">Historique</string>
+
+    <!-- Écran Modèle (Partie 3 - Étudiant B) -->
+    <string name="titre_modele">À propos du modèle</string>
+    <string name="menu_modele">À propos</string>
+    <string name="section_performances">Performances</string>
+    <string name="section_donnees">Données d\'entraînement</string>
+    <string name="source_dataset">Source : SMS Spam Collection (UCI Machine Learning Repository).</string>
+    <string name="date_format">Entraîné le %s</string>
+    <string name="metrique_exactitude">Exactitude</string>
+    <string name="aide_exactitude">Messages bien classés</string>
+    <string name="metrique_precision">Précision</string>
+    <string name="aide_precision">Vrais spams parmi les spams détectés</string>
+    <string name="metrique_rappel">Rappel</string>
+    <string name="aide_rappel">Spams détectés parmi tous les spams</string>
+    <string name="metrique_f1">Score F1</string>
+    <string name="aide_f1">Moyenne précision/rappel</string>
+    <string name="nb_entrainement_format">%d messages d\'entraînement</string>
+    <string name="nb_test_format">%d messages de test</string>
+    <string name="reessayer">Réessayer</string>
+    <string name="pourcentage_format">%d %%%</string>
+</resources>
